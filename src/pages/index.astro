@@ -1,0 +1,49 @@
+---
+import App from '@/components/App';
+import '@/styles/global.css';
+
+export const prerender = false;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Generate shieldcn.dev badges for any GitHub repo. Auto-detect the stack, customize colors, export JSON."
+    />
+    <title>shieldcngen — shieldcn.dev badge generator</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header">
+        <div>
+          <h1>shieldcngen</h1>
+          <div class="tagline">
+            Auto-generate <a href="https://shieldcn.dev" target="_blank" rel="noreferrer">shieldcn.dev</a>
+            badges from a GitHub URL.
+          </div>
+        </div>
+      </header>
+
+      <App client:load />
+
+      <footer class="footer">
+        <div>
+          Built on <a href="https://shieldcn.dev" target="_blank" rel="noreferrer">shieldcn.dev</a>.
+          No data stored — everything happens in your browser and in edge requests.
+        </div>
+        <div>
+          <a
+            href="https://github.com/k33bs/shieldcngen"
+            target="_blank"
+            rel="noreferrer"
+          >Source on GitHub</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

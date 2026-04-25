@@ -1,0 +1,13 @@
+node_modules/
+.astro/
+dist/
+.wrangler/
+.output/
+.env
+.env.*
+!.env.example
+.DS_Store
+.vscode/
+.idea/
+*.log
+docs/
